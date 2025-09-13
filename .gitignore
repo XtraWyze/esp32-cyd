@@ -1,0 +1,17 @@
+# PlatformIO
+.pio/
+.piolibdeps/
+.ccls-cache/
+.vscode/.browse.VC.db*
+.vscode/launch.json
+.vscode/ipch/
+CMakeListsPrivate.txt
+cmake-build*/
+
+# VSCode
+.history/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
